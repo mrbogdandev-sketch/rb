@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooster Box — приватный сервер Chicken Gun</title>
+  <meta name="description" content="Rooster Box — приватный сервер по Chicken Gun. Свои карты, редкие скины, система друзей, редактор карт и сезонные ивенты.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rooster Box — приватный сервер Chicken Gun">
+  <meta property="og:description" content="Свои карты, редкие скины, система друзей и сезонные ивенты. Добро пожаловать в Rooster Box.">
+  <meta property="og:image" content="assets/img/bg.jpg">
+  <link rel="icon" href="assets/img/logosmall.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/main.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="assets/img/bg.jpg" as="image">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/marked.min.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#features">Перейти к содержанию</a>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-shell" id="nav-shell">
+      <a class="brand" href="#top" aria-label="Rooster Box — на главную">
+        <img src="assets/img/logosmall.svg" alt="" width="38" height="38">
+      </a>
+
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a class="nav-link" href="#features" data-nav="features">Особенности</a>
+        <a class="nav-link" href="#roadmap" data-nav="roadmap">Roadmap</a>
+        <a class="nav-link" href="#rules" data-nav="rules">Правила</a>
+        <a class="nav-link" href="#contacts" data-nav="contacts">Контакты</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#features" data-nav="features">Особенности</a>
+      <a href="#roadmap" data-nav="roadmap">Roadmap</a>
+      <a href="#rules" data-nav="rules">Правила</a>
+      <a href="#contacts" data-nav="contacts">Контакты</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Rooster Box — приватный сервер Chicken Gun">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/img/bg.jpg" alt="" width="1600" height="900" fetchpriority="high">
+      </div>
+      <div class="hero__inner container">
+        <h1 class="sr-only">Rooster Box — приватный сервер Chicken Gun</h1>
+
+        <img class="hero__logo" src="assets/img/logofull.svg" alt="Rooster Box" width="541" height="109">
+
+        <p class="hero__desc">
+          <strong>Rooster Box</strong> — это приватный сервер по Chicken Gun, где ты сам
+          выбираешь, как играть. Свои карты, редкие скины, дружное сообщество
+          и ивенты, которых нет в оригинале.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://t.me/rbreleases" target="_blank" rel="noopener noreferrer">
+            Присоединиться
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#features">
+            Смотреть возможности
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 4v11M5 11l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--features" id="features" data-nav-section="features" aria-labelledby="features-title">
+      <span class="section__flash" aria-hidden="true"></span>
+      <div class="container section__inner">
+        <header class="section-head" data-reveal>
+          <h2 id="features-title">Особенности игры</h2>
+        </header>
+
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal>
+            <div class="feature-card__media">
+              <img src="assets/img/acco.png" alt="Профиль игрока в Rooster Box" width="936" height="522" loading="lazy" decoding="async">
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title">Профили</h3>
+              <p class="feature-card__text">
+                Твой профиль — это витрина. Ставь аватар, выбирай фон, показывай
+                статистику и собирай коллекцию достижений.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-card__media">
+              <img src="assets/img/friends.png" alt="Система друзей в Rooster Box" width="936" height="522" loading="lazy" decoding="async">
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title">Система друзей</h3>
+              <p class="feature-card__text">
+                Добавляй друзей, следи за онлайном и собирай лобби
+                в пару кликов. Играть вместе проще, чем когда-либо.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-card__media">
+              <img src="assets/img/mapeditor.png" alt="Редактор карт в Rooster Box" width="936" height="522" loading="lazy" decoding="async">
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title">Редактор карт</h3>
+              <p class="feature-card__text">
+                Строй собственные арены, расставляй препятствия и продумывай
+                маршруты. Лучшие карты попадают в ротацию сервера.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-card__media">
+              <img src="assets/img/skins.png" alt="Скины в Rooster Box" width="936" height="522" loading="lazy" decoding="async">
+            </div>
+            <div class="feature-card__body">
+              <h3 class="feature-card__title">Скины</h3>
+              <p class="feature-card__text">
+                Эксклюзивные образы, которых не найти на других серверах.
+                Собирай коллекцию и меняй стиль под настроение.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-note" data-reveal>
+          <p>и многое другое</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="roadmap" data-nav-section="roadmap" aria-labelledby="roadmap-title">
+      <span class="section__flash" aria-hidden="true"></span>
+      <div class="container section__inner">
+        <header class="section-head" data-reveal>
+          <h2 id="roadmap-title">Дорожная карта</h2>
+        </header>
+
+        <div class="roadmap-card" data-reveal>
+          <h3 class="roadmap-title">
+            Пока что ничего не запланировано.<br> Приходите попозже
+          </h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--rules" id="rules" data-nav-section="rules" aria-labelledby="rules-title">
+      <span class="section__flash" aria-hidden="true"></span>
+      <div class="container section__inner">
+        <header class="section-head" data-reveal>
+          <h2 id="rules-title">Правила игры</h2>
+        </header>
+
+        <div class="rules-toolbar" data-reveal>
+          <button class="rules-toggle-all" type="button" id="rules-toggle-all" aria-expanded="false">
+            <span id="rules-toggle-label">Раскрыть все</span>
+            <i aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="rules-root" id="rules-root"></div>
+        <noscript>
+          <p class="rules-noscript">Для интерактивных правил включите JavaScript в настройках браузера.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="section section--contacts" id="contacts" data-nav-section="contacts" aria-labelledby="contacts-title">
+      <span class="section__flash" aria-hidden="true"></span>
+      <div class="container section__inner">
+        <header class="section-head" data-reveal>
+          <h2 id="contacts-title">Свяжись с нами</h2>
+        </header>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="https://t.me/cgbgdbot" target="_blank" rel="noopener noreferrer" data-reveal>
+            <span class="contact-card__icon contact-card__icon--red" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M21.7 4.3 18.4 20c-.25 1.1-.9 1.37-1.82.85l-5.03-3.7-2.43 2.34c-.27.27-.5.5-1.02.5l.36-5.13 9.34-8.44c.4-.36-.09-.56-.63-.2L6.83 13.05.9 11.2c-1.28-.4-1.3-1.28.27-1.9L20.6 2.55c1.07-.4 2 .25 1.1 1.75Z" fill="currentColor"/>
+                <path d="M17.8 3.6l.62 2.36 2.36.62-2.36.62-.62 2.36-.62-2.36-2.36-.62 2.36-.62.62-2.36Z" fill="currentColor" opacity=".55"/>
+              </svg>
+            </span>
+            <h3>Telegram-бот</h3>
+            <span class="contact-card__handle">@cgbgdbot</span>
+          </a>
+
+          <a class="contact-card" href="https://t.me/ricksuppor" target="_blank" rel="noopener noreferrer" data-reveal>
+            <span class="contact-card__icon contact-card__icon--dark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M21.7 4.3 18.4 20c-.25 1.1-.9 1.37-1.82.85l-5.03-3.7-2.43 2.34c-.27.27-.5.5-1.02.5l.36-5.13 9.34-8.44c.4-.36-.09-.56-.63-.2L6.83 13.05.9 11.2c-1.28-.4-1.3-1.28.27-1.9L20.6 2.55c1.07-.4 2 .25 1.1 1.75Z" fill="currentColor"/>
+                <path d="M18.7 2.8a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm0 1.6a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8Z" fill="currentColor" opacity=".55"/>
+              </svg>
+            </span>
+            <h3>Менеджер</h3>
+            <span class="contact-card__handle">@ricksuppor</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">© <span id="year">2026</span> Rooster Box. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script type="text/markdown" id="rules-source">
+## 1. Что разрешено (не наказывается)
+### Ругань в чате
+Эмоции и прямые оскорбления во время матча разрешены. Если игрок мешает, используйте кнопку мута.
+
+> **Наказание:** не предусмотрено.
+
+### Любые ники (кроме запрещённых ниже)
+Можно ставить любые имена. Настоящие разработчики и администраторы отмечены специальной галочкой.
+
+> **Наказание:** не предусмотрено.
+
+## 2. Временные блокировки
+### Контент 18+ на сервере
+Порнография, обнажённые тела и сцены жестокости на аватарке, фоне профиля или в нике.
+
+> **Наказание:** удаление изображения + бан на **24 часа**.
+
+### Публикация личных данных
+Размещение чужих фотографий, адресов или номеров телефонов без согласия.
+
+> **Наказание:** удаление данных + бан на **7 дней**.
+
+### Угрозы и травля в чате
+Склонение к суициду, угрозы расправой в реальной жизни и целенаправленная травля.
+
+> **Наказание:** бан на **7 дней**.
+
+## 3. Вечные блокировки
+### Нацизм, экстремизм и терроризм
+Символика Третьего рейха, свастика, знаки террористических организаций и оправдание терактов в нике, чате, на аватарке или фоне профиля.
+
+> **Наказание:** бан навсегда.
+
+### Язык вражды и призывы к насилию
+Расизм, призывы к истреблению или насилию по признаку расы, национальности, религии или инвалидности.
+
+> **Наказание:** бан навсегда.
+
+### Запрещённый шок-контент
+Детская порнография в любом виде, жестокое обращение с животными и реальные убийства на аватарке или фоне.
+
+> **Наказание:** бан навсегда.
+
+### Вред проекту
+Попытки взлома, DDoS-атаки, распространение вирусов под видом модификаций, а также угрозы или публикация личных данных разработчика.
+
+> **Наказание:** бан навсегда.
+
+### Нарушения в соцсетях проекта
+Отправка материалов с нацизмом, расизмом или призывами к насилию в предложку бота, комментарии Telegram-канала или под видео в TikTok.
+
+> **Наказание:** бан игрового аккаунта навсегда.
+
+## Примечание
+- Повторное нарушение из раздела 2 приводит к **бану навсегда**.
+- Наказания выдаются по факту нарушения или по доказательствам от игроков.
+- Если вы столкнулись с нарушением, [напишите менеджеру](https://t.me/ricksuppor).
+  </script>
+</body>
+</html>
